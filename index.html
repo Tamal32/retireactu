@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rentals at Dallas helps renters find quality apartments, townhomes, and single-family homes across Dallas neighborhoods."
+    />
+    <title>Rentals at Dallas | Find Your Next Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#" class="logo">rentals<span>atdallas</span>.net</a>
+        <nav class="nav-links">
+          <a href="#listings">Listings</a>
+          <a href="#neighborhoods">Neighborhoods</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Dallas Rental Experts</p>
+            <h1>Find rentals in Dallas that actually fit your lifestyle.</h1>
+            <p class="hero-copy">
+              Search curated apartments, condos, and houses in Uptown, Deep Ellum,
+              Oak Lawn, and beyond. Fast tours, transparent pricing, local guidance.
+            </p>
+            <form class="search-card" id="search-form">
+              <label>
+                Neighborhood
+                <input type="text" id="area" placeholder="e.g., Bishop Arts" required />
+              </label>
+              <label>
+                Monthly Budget
+                <input type="number" id="budget" min="500" placeholder="e.g., 2200" required />
+              </label>
+              <button type="submit">Search Rentals</button>
+            </form>
+            <p id="search-result" class="search-result" aria-live="polite"></p>
+          </div>
+          <div class="hero-panel">
+            <h2>What you get</h2>
+            <ul>
+              <li>✅ Verified listings only</li>
+              <li>✅ Same-day tour coordination</li>
+              <li>✅ Neighborhood-by-neighborhood insights</li>
+              <li>✅ Lease support from search to signing</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="listings">
+        <div class="container">
+          <h2>Featured Dallas Listings</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Modern Uptown Studio</h3>
+              <p>Walkable nightlife, rooftop lounge, gated parking.</p>
+              <p class="price">From $1,850/mo</p>
+            </article>
+            <article class="card">
+              <h3>Deep Ellum Loft</h3>
+              <p>Industrial style, pet-friendly, near DART stations.</p>
+              <p class="price">From $2,200/mo</p>
+            </article>
+            <article class="card">
+              <h3>Lakewood Townhome</h3>
+              <p>2-bedroom layout, private garage, trail access.</p>
+              <p class="price">From $2,650/mo</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted" id="neighborhoods">
+        <div class="container">
+          <h2>Explore Popular Neighborhoods</h2>
+          <div class="chips">
+            <span>Uptown</span>
+            <span>Oak Lawn</span>
+            <span>Lower Greenville</span>
+            <span>Bishop Arts</span>
+            <span>Deep Ellum</span>
+            <span>Design District</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="why-us">
+        <div class="container two-col">
+          <div>
+            <h2>Why renters choose RentalsAtDallas.net</h2>
+            <p>
+              We focus on Dallas only, so you get recommendations based on commute,
+              lifestyle, and true move-in costs—not generic list sorting.
+            </p>
+          </div>
+          <ul class="benefits">
+            <li><strong>Local-first service:</strong> Insights from agents who live in DFW.</li>
+            <li><strong>Faster applications:</strong> Streamlined pre-screening process.</li>
+            <li><strong>No hidden surprises:</strong> Transparent fees and lease terms.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-wrap">
+        <div>
+          <h2>Ready to move?</h2>
+          <p>Email: hello@rentalsatdallas.net</p>
+          <p>Phone: (214) 555-0132</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@email.com" />
+          </label>
+          <button type="button">Request a Callback</button>
+        </form>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
